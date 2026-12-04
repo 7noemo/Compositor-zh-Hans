@@ -1399,9 +1399,6 @@
 "GIF keeps fully transparent or opaque pixels; soft edges use a 50% threshold." = "GIF 保留完全透明或不透明的像素；柔和边缘使用 50% 阈值。";
 "How long each frame shows" = "每帧显示时长";
 "Keep transparent areas" = "保留透明区域";
-"Other formats: TIFF, PDF and GIF%@" = "其他格式：TIFF、PDF 和 GIF%@";
-"Other formats: TIFF, PDF and GIF%lf" = "其他格式：TIFF、PDF 和 GIF%lf";
-"Other formats: TIFF, PDF and GIF%lld" = "其他格式：TIFF、PDF 和 GIF%lld";
 "Pause" = "暂停";
 "Pause animation preview" = "暂停动画预览";
 "Pause the animation preview." = "暂停动画预览。";
@@ -1533,3 +1530,8 @@
 "Turn on Allow MCP control to connect AI apps." = "打开允许 MCP 控制以连接 AI 应用。";
 "Updates" = "更新";
 "View GitHub Releases" = "查看 GitHub 发行版";
+"At 100%, WebP is lossless: every pixel is kept, as in a PNG." = "在 100% 时，WebP 是无损的：每个像素都被保留，与 PNG 相同。";
+"Lossless" = "无损";
+"Other formats: WebP for the web, TIFF, PDF and GIF%@" = "其他格式：用于网络的 WebP、TIFF、PDF 和 GIF%@";
+"Other formats: WebP for the web, TIFF, PDF and GIF%lf" = "其他格式：用于网络的 WebP、TIFF、PDF 和 GIF%lf";
+"Other formats: WebP for the web, TIFF, PDF and GIF%lld" = "其他格式：用于网络的 WebP、TIFF、PDF 和 GIF%lld";
