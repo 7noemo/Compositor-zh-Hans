@@ -1,7 +1,7 @@
 {
   "_comment": "上一轮扫描到的 A 类文案原文（含 \"\\(x)\" 插值写法）。prune-obsolete.py 拿它对比出上游删掉/改名、因而在语言包里成了孤儿的 key。由 CI 自动维护，不要手工编辑。",
-  "tag": "v1.8.3",
-  "count": 676,
+  "tag": "v1.9.1",
+  "count": 677,
   "keys": [
     "",
     "#",
@@ -588,6 +588,7 @@
     "Targeted adjustment: drag on the image to change that color's saturation, or its hue with Command held",
     "Text color",
     "Text fields keep standard macOS editing keys. Dialogs share the Apply/Cancel assignments above. Numeric fields use Up/Down, with Shift for larger steps. Standard macOS commands include ⌘Q to quit and ⌃⌘F for full screen.",
+    "The Airbrush is soft, with Hardness to firm it up. The Pen lays smooth ink that tapers; the Pencil lays graphite that builds up on the paper’s grain",
     "The aperture's shape: round wide open, a hexagon of blades, an anamorphic oval, or a cat's eye toward the edges",
     "The blur where the line ends, and past it",
     "The blur where the line starts",
