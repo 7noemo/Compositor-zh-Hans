@@ -1536,3 +1536,10 @@
 "Other formats: WebP for the web, TIFF, PDF and GIF%lf" = "其他格式：用于网络的 WebP、TIFF、PDF 和 GIF%lf";
 "Other formats: WebP for the web, TIFF, PDF and GIF%lld" = "其他格式：用于网络的 WebP、TIFF、PDF 和 GIF%lld";
 "The Airbrush is soft, with Hardness to firm it up. The Pen lays smooth ink that tapers; the Pencil lays graphite that builds up on the paper’s grain" = "喷枪柔和，可通过硬度使其变硬。钢笔铺展平滑且逐渐变细的墨水；铅笔铺展石墨，在纸张纹理上逐渐堆积";
+"Clear Exclusions" = "清除排除区域";
+"Drag over anything the fill should avoid copying." = "在填充时应避免拷贝的任何内容上拖动。";
+"Drag squares to reshape or circles to bend edges. Option-click a square to pin or release it." = "拖动方块可重塑形状，拖动圆点可弯曲边缘。按住 Option 键点按方块可固定或释放该点。";
+"Exclude Areas…" = "排除区域…";
+"Reset Warp" = "重置变形";
+"Undo Last" = "撤销上一步";
+"Warp a single image layer with a mesh" = "使用网格变形单个图像图层";

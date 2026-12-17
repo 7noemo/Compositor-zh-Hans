@@ -1,2 +1,9 @@
 # 由 scripts/tools/translate_missing.py 自动生成，请勿手工编辑。
 # 人工修完请把满意的条目移进 translations/curated.tsv。
+Clear Exclusions	清除排除区域
+Drag over anything the fill should avoid copying.	在填充时应避免拷贝的任何内容上拖动。
+Drag squares to reshape or circles to bend edges. Option-click a square to pin or release it.	拖动方块可重塑形状，拖动圆点可弯曲边缘。按住 Option 键点按方块可固定或释放该点。
+Exclude Areas…	排除区域…
+Reset Warp	重置变形
+Undo Last	撤销上一步
+Warp a single image layer with a mesh	使用网格变形单个图像图层
