@@ -1519,7 +1519,6 @@
 "Frame %lld of %lld" = "第 %lld 帧，共 %lld 帧";
 "Frame delay" = "帧延迟";
 "GIF frame" = "GIF 帧";
-"General" = "通用";
 "Open Again" = "再次打开";
 "Read what changed in each version on GitHub." = "在 GitHub 上查看每个版本的更改内容。";
 "Release Notes" = "发行说明";
@@ -1528,7 +1527,6 @@
 "Software Update" = "软件更新";
 "Text fields keep standard macOS editing keys. Dialogs share the Apply/Cancel assignments above. Numeric fields use Up/Down, with Shift for larger steps. Standard macOS commands include ⌘Q to quit and ⌃⌘F for full screen." = "文本栏保留标准 macOS 编辑按键。对话框共用上方的应用/取消分配。数值栏使用上/下方向键，按住 Shift 可加大步进。标准 macOS 命令包括 ⌘Q 退出和 ⌃⌘F 全屏。";
 "Turn on Allow MCP control to connect AI apps." = "打开允许 MCP 控制以连接 AI 应用。";
-"Updates" = "更新";
 "View GitHub Releases" = "查看 GitHub 发行版";
 "At 100%, WebP is lossless: every pixel is kept, as in a PNG." = "在 100% 时，WebP 是无损的：每个像素都被保留，与 PNG 相同。";
 "Lossless" = "无损";
@@ -1543,3 +1541,13 @@
 "Reset Warp" = "重置变形";
 "Undo Last" = "撤销上一步";
 "Warp a single image layer with a mesh" = "使用网格变形单个图像图层";
+"Add flecks and fine scratches where the ink has worn away" = "在油墨磨损处添加斑点和细小划痕";
+"Fine colored grain, strongest in the midtones" = "细腻的彩色颗粒，在中间调最强";
+"Offset the printing plates to give dots and edges colored fringes" = "偏移印版，使网点和边缘产生彩色镶边";
+"Raise the threshold to make only the brightest areas cast a glow" = "提高阈值，使仅最亮的区域产生光晕";
+"Show %@ in menus" = "在菜单中显示 %@";
+"Show %lf in menus" = "在菜单中显示 %lf";
+"Show %lld in menus" = "在菜单中显示 %lld";
+"Spacing of the diagonal halftone dots in layer pixels" = "对角半调网点的间距，以图层像素为单位";
+"Spread light from bright areas beneath the printed texture" = "从印刷纹理下方的亮部扩散光线";
+"Strength of the halftone, deep shadows and warm paper highlights" = "半调、深阴影和暖色纸张高光的强度";

@@ -1,2 +1,12 @@
 # 由 scripts/tools/translate_missing.py 自动生成，请勿手工编辑。
 # 人工修完请把满意的条目移进 translations/curated.tsv。
+Add flecks and fine scratches where the ink has worn away	在油墨磨损处添加斑点和细小划痕
+Fine colored grain, strongest in the midtones	细腻的彩色颗粒，在中间调最强
+Offset the printing plates to give dots and edges colored fringes	偏移印版，使网点和边缘产生彩色镶边
+Raise the threshold to make only the brightest areas cast a glow	提高阈值，使仅最亮的区域产生光晕
+Show %@ in menus	在菜单中显示 %@
+Show %lf in menus	在菜单中显示 %lf
+Show %lld in menus	在菜单中显示 %lld
+Spacing of the diagonal halftone dots in layer pixels	对角半调网点的间距，以图层像素为单位
+Spread light from bright areas beneath the printed texture	从印刷纹理下方的亮部扩散光线
+Strength of the halftone, deep shadows and warm paper highlights	半调、深阴影和暖色纸张高光的强度
