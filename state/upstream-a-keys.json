@@ -1,7 +1,7 @@
 {
   "_comment": "上一轮扫描到的 A 类文案原文（含 \"\\(x)\" 插值写法）。prune-obsolete.py 拿它对比出上游删掉/改名、因而在语言包里成了孤儿的 key。由 CI 自动维护，不要手工编辑。",
-  "tag": "v2.1.1",
-  "count": 692,
+  "tag": "v2.2",
+  "count": 694,
   "keys": [
     "",
     "#",
@@ -24,6 +24,7 @@
     "All Layers",
     "Allow MCP control",
     "Amount",
+    "An estimate: plain footage takes less, busy footage can take more",
     "Analyze the active layer only, or every visible layer as shown",
     "Anchor",
     "Anti-alias",
@@ -375,6 +376,7 @@
     "Mask's Black Areas",
     "Match the clicked pixel, or the average of the pixels around it",
     "Medium Contrast",
+    "Medium and Low make a smaller file at the same size in pixels",
     "Midtones",
     "Monochromatic",
     "More formats",

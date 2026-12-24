@@ -1,2 +1,4 @@
 # 由 scripts/tools/translate_missing.py 自动生成，请勿手工编辑。
 # 人工修完请把满意的条目移进 translations/curated.tsv。
+An estimate: plain footage takes less, busy footage can take more	估算值：画面简单的素材占用较少，画面复杂的素材占用较多
+Medium and Low make a smaller file at the same size in pixels	在像素尺寸相同的情况下，中、低质量会生成更小的文件

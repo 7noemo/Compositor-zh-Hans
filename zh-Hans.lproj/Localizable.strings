@@ -1551,3 +1551,5 @@
 "Spacing of the diagonal halftone dots in layer pixels" = "对角半调网点的间距，以图层像素为单位";
 "Spread light from bright areas beneath the printed texture" = "从印刷纹理下方的亮部扩散光线";
 "Strength of the halftone, deep shadows and warm paper highlights" = "半调、深阴影和暖色纸张高光的强度";
+"An estimate: plain footage takes less, busy footage can take more" = "估算值：画面简单的素材占用较少，画面复杂的素材占用较多";
+"Medium and Low make a smaller file at the same size in pixels" = "在像素尺寸相同的情况下，中、低质量会生成更小的文件";
