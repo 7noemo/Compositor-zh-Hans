@@ -1,4 +1,14 @@
 # 由 scripts/tools/translate_missing.py 自动生成，请勿手工编辑。
 # 人工修完请把满意的条目移进 translations/curated.tsv。
-An estimate: plain footage takes less, busy footage can take more	估算值：画面简单的素材占用较少，画面复杂的素材占用较多
-Medium and Low make a smaller file at the same size in pixels	在像素尺寸相同的情况下，中、低质量会生成更小的文件
+Delete “%@”?	要删除“%@”吗？
+Delete “%lf”?	要删除“%lf”吗？
+Delete “%lld”?	要删除“%lld”吗？
+New preset name	新预设名称
+No presets yet	尚无预设
+Presets	预设
+Rename	重命名
+Rename %@	重命名 %@
+Rename %lf	重命名 %lf
+Rename %lld	重命名 %lld
+Save these settings as a preset	将这些设置存储为预设
+Save these settings under a name, or apply a saved look	以名称存储这些设置，或应用已存储的外观
