@@ -457,7 +457,6 @@
 "End of the hue range, in degrees." = "色相范围终点（度）。";
 "Noise Reduction" = "降噪";
 "Enable Lens Profile Corrections" = "启用镜头配置文件";
-"Choose the vignette color" = "选择暗角颜色";
 "Color Picker (Gradient Map Highlights)" = "颜色选择器（渐变映射高光）";
 "Color Picker (Gradient Map Shadows)" = "颜色选择器（渐变映射阴影）";
 "Camera Raw Filter" = "Camera Raw 滤镜";
@@ -1453,7 +1452,6 @@
 "Width:height, such as 4:5 or 3:2" = "宽度:高度，例如 4:5 或 3:2";
 "Split each copy's red and blue apart, as glass does; 0 keeps the copies crisp" = "像玻璃那样将每个副本的红色和蓝色分离；0 保持副本清晰";
 "Add Light" = "添加光照";
-"Choose this light's color" = "选择此光照的颜色";
 "Finding the subject…" = "正在查找主体…";
 "How far the light wraps around the subject's edges" = "光照环绕主体边缘的范围";
 "How the light ends on the inside: low feathers it off softly from the edge, high holds it bright and ends it crisply" = "光照在内侧的结束方式：较低值从边缘柔和羽化，较高值保持明亮并清晰结束";
@@ -1464,7 +1462,6 @@
 "Light the subject from another side as well" = "同时从另一侧照亮主体";
 "Remove this light" = "移除此光照";
 "Where the light comes from, behind the subject: 0° from the right, 90° from above" = "光照来自主体后方的位置：0° 来自右侧，90° 来自上方";
-"Choose the light's color" = "选择光照颜色";
 "Click or drag on the canvas to move the light" = "在画布上单击或拖动以移动光照";
 "Close the filter and add the depth the haze goes by as a new layer: white is near, black is far" = "关闭滤镜并将雾效所依据的深度作为新图层添加：白色为近，黑色为远";
 "Convert to 16-Bit" = "转换为 16 位";
@@ -1526,14 +1523,12 @@
 "Revert Changes" = "恢复更改";
 "Software Update" = "软件更新";
 "Text fields keep standard macOS editing keys. Dialogs share the Apply/Cancel assignments above. Numeric fields use Up/Down, with Shift for larger steps. Standard macOS commands include ⌘Q to quit and ⌃⌘F for full screen." = "文本栏保留标准 macOS 编辑按键。对话框共用上方的应用/取消分配。数值栏使用上/下方向键，按住 Shift 可加大步进。标准 macOS 命令包括 ⌘Q 退出和 ⌃⌘F 全屏。";
-"Turn on Allow MCP control to connect AI apps." = "打开允许 MCP 控制以连接 AI 应用。";
 "View GitHub Releases" = "查看 GitHub 发行版";
 "At 100%, WebP is lossless: every pixel is kept, as in a PNG." = "在 100% 时，WebP 是无损的：每个像素都被保留，与 PNG 相同。";
 "Lossless" = "无损";
 "Other formats: WebP for the web, TIFF, PDF and GIF%@" = "其他格式：用于网络的 WebP、TIFF、PDF 和 GIF%@";
 "Other formats: WebP for the web, TIFF, PDF and GIF%lf" = "其他格式：用于网络的 WebP、TIFF、PDF 和 GIF%lf";
 "Other formats: WebP for the web, TIFF, PDF and GIF%lld" = "其他格式：用于网络的 WebP、TIFF、PDF 和 GIF%lld";
-"The Airbrush is soft, with Hardness to firm it up. The Pen lays smooth ink that tapers; the Pencil lays graphite that builds up on the paper’s grain" = "喷枪柔和，可通过硬度使其变硬。钢笔铺展平滑且逐渐变细的墨水；铅笔铺展石墨，在纸张纹理上逐渐堆积";
 "Clear Exclusions" = "清除排除区域";
 "Drag over anything the fill should avoid copying." = "在填充时应避免拷贝的任何内容上拖动。";
 "Drag squares to reshape or circles to bend edges. Option-click a square to pin or release it." = "拖动方块可重塑形状，拖动圆点可弯曲边缘。按住 Option 键点按方块可固定或释放该点。";
@@ -1565,3 +1560,8 @@
 "Rename %lld" = "重命名 %lld";
 "Save these settings as a preset" = "将这些设置存储为预设";
 "Save these settings under a name, or apply a saved look" = "以名称存储这些设置，或应用已存储的外观";
+"%@ · D black and white · X swap · [ ] size · Shift-[ ] hardness · 1–0 opacity · Escape cancel" = "%@ · D 黑白 · X 交换 · [ ] 大小 · Shift-[ ] 硬度 · 1–0 不透明度 · Escape 取消";
+"%lf · D black and white · X swap · [ ] size · Shift-[ ] hardness · 1–0 opacity · Escape cancel" = "%lf · D 黑白 · X 交换 · [ ] 大小 · Shift-[ ] 硬度 · 1–0 不透明度 · Escape 取消";
+"%lld · D black and white · X swap · [ ] size · Shift-[ ] hardness · 1–0 opacity · Escape cancel" = "%lld · D 黑白 · X 交换 · [ ] 大小 · Shift-[ ] 硬度 · 1–0 不透明度 · Escape 取消";
+"JPEG quality" = "JPEG 品质";
+"Save edits to original images" = "将编辑保存到原始图像";
