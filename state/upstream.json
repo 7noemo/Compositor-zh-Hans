@@ -2,26 +2,35 @@
   "_comment": "由 .github/workflows/sync-upstream.yml 自动维护。手工编辑也没问题，下一轮同步会覆盖这几个统计字段。",
   "upstream": {
     "repo": "robbietilton/Compositor",
-    "latest_tag": "v2.3",
-    "latest_version": "2.3",
-    "published_at": "2026-12-29T17:30:38Z"
+    "latest_tag": "v2.3.1",
+    "latest_version": "2.3.1",
+    "published_at": "2026-12-30T04:00:14Z"
   },
   "localized": {
     "repo": "7noemo/Compositor-zh-Hans",
     "strings_total": 1474,
-    "translatable_strings": 704,
-    "translatable_covered": 691,
-    "coverage_percent": 98.2,
+    "translatable_strings": 699,
+    "translatable_covered": 686,
+    "coverage_percent": 98.1,
     "untranslatable_sites": 248,
     "untranslatable_expressions": 112,
     "scan_found": 1817,
     "scan_covered": 1276,
     "scan_todo": 541,
     "scan_coverage_percent": 70.2,
-    "last_sync": "2026-12-29",
-    "last_release": "lang-v2.3"
+    "last_sync": "2026-12-30",
+    "last_release": "lang-v2.3.1"
   },
   "history": [
+    {
+      "tag": "v2.3.1",
+      "version": "2.3.1",
+      "synced_at": "2026-12-30",
+      "strings_total": 1474,
+      "coverage_percent": 98.1,
+      "release_tag": "lang-v2.3.1",
+      "note": "上游发新版，自动同步"
+    },
     {
       "tag": "v2.3",
       "version": "2.3",
@@ -281,15 +290,6 @@
       "strings_total": 1412,
       "coverage_percent": 98.3,
       "release_tag": "lang-v1.6.4",
-      "note": "上游发新版，自动同步"
-    },
-    {
-      "tag": "v1.6.3",
-      "version": "1.6.3",
-      "synced_at": "2026-11-04",
-      "strings_total": 1411,
-      "coverage_percent": 98.3,
-      "release_tag": "lang-v1.6.3",
       "note": "上游发新版，自动同步"
     }
   ]

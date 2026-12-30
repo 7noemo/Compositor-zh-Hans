@@ -479,7 +479,6 @@
 "Difference" = "差值";
 "Color Range…" = "色彩范围…";
 "Color for the added canvas" = "添加画布的颜色";
-"Color Overlay" = "颜色叠加";
 "Color Picker (Text Color)" = "颜色选择器（文本颜色）";
 "Color Picker (Background Color)" = "颜色选择器（背景颜色）";
 "Color Picker (Foreground Color)" = "颜色选择器（前景颜色）";
@@ -774,14 +773,10 @@
 "Perspective allows stronger keystone. Rectilinear keeps the warp gentler." = "「透视」允许更强烈的梯形校正。「矩形」使变形更柔和。";
 "Process" = "处理";
 "Fuzziness" = "容差";
-"Inner Shadow" = "内阴影";
-"Outer Glow" = "外发光";
-"Inner Glow" = "内发光";
 "Stroke" = "描边";
 "Position" = "位置";
 "Outside" = "外部";
 "Inside" = "内部";
-"Drop Shadow" = "投影";
 "Protect bright areas near the edge" = "保护边缘附近的亮部区域";
 "Style" = "样式";
 "The height of each line of characters" = "每行字符的高度";
